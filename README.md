@@ -2,7 +2,8 @@ StudyTimer
 =====
 
 A simple Arduino sketch for a study timer!
-Users:
+
+Makes use of:
 + The Arduino Nano Every's RTC PIT for the seconds counting
 + Adafruit_SSD1306 to drive a small OLED
 + the segris font from https://poi.sn/blog/segris
