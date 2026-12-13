@@ -16,3 +16,6 @@ There are four states:
 + Alarm, which is reached after the timer expires, where either button returns to idle
 
 When the timer is running, the colon will blink. When the alarm is set off, the whole screen will flash.
+
+## TODO
+I'd like to add a little border that starts out full and slowly rotates down like a timer
